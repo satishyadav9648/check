@@ -15,6 +15,7 @@ void solve (ll idx, vector<ll> &a, vector<ll> &b, ll d, ll v){
   solve(idx+1, a, b, d+a[idx], v+b[idx]);
   
   solve(idx+1, a, b, d, v);
+  cout<<"satish";
 }
 
 int main (){
